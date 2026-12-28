@@ -1,0 +1,10 @@
+/* One figure, then the facts around it. Everything else is the desktop's look. */
+main > * { max-width: 34rem; }
+#place { margin: 0; color: var(--quiet); }
+#figure {
+  margin: .25rem 0 1.5rem; font: 400 7rem/1 var(--figures);
+  letter-spacing: -.06em; font-variant-numeric: tabular-nums;
+}
+#figure i { margin-left: .5rem; font-size: .3em; font-style: normal; letter-spacing: 0; color: var(--quiet); }
+.rows > li { justify-content: space-between; }
+#trouble { color: var(--quiet); }

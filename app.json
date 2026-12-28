@@ -1,0 +1,15 @@
+{
+  "name": "Weather",
+  "icon": "cloud-sun",
+  "about": "The weather where you are",
+  "words": ["forecast", "temperature", "rain"],
+  "access": [],
+  "network": { "connect": ["https://api.open-meteo.com"] },
+  "bar": {
+    "section": "right",
+    "icon": "icon.svg",
+    "text": "Weather",
+    "opens": "popup.html",
+    "refresh": { "page": "refresh.html", "every": 900 }
+  }
+}

@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Weather</title>
+<link rel="stylesheet" href="/desktop.css">
+<link rel="stylesheet" href="app.css">
+<header><h1>Weather</h1></header>
+<main>
+  <p id="place"></p>
+  <p id="figure" aria-live="polite"><span id="degrees">–</span><i id="unit"></i></p>
+  <ul class="rows">
+    <li><span>Wind</span><span id="wind">–</span></li>
+    <li><span>Measured</span><span id="time">–</span></li>
+    <li><span>From</span><span>api.open-meteo.com</span></li>
+  </ul>
+  <p id="trouble" hidden><span></span> <button id="again">Try again</button></p>
+</main>
+<script type="module" src="app.js"></script>

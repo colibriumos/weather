@@ -1,0 +1,6 @@
+/* The card under the item in the bar. The desktop draws its glass and
+   hangs it there. It is this wide, and as tall as what it holds. */
+body > main { width: 21rem; padding-inline: 1.5rem; overflow: hidden; }
+#figure { margin-bottom: 1rem; font-size: 5rem; }
+/* The card is small. When something went wrong, that takes the place of the rows. */
+body > main:has(#trouble:not([hidden])) .rows { display: none; }
