@@ -21,6 +21,17 @@ You can turn each off later in System, under Access. To remove the app:
 clbr remove colibriumos-weather
 ```
 
+A Colibrium that installs apps from an address takes the same files
+from theirs:
+
+```sh
+clbr install https://raw.githubusercontent.com/colibriumos/weather/main
+```
+
+`app.json` gives the version and lists every file with its fingerprint,
+and `clbr` takes no file that differs. After a change to any file, give
+`app.json` a new version and run `clbr pack` before the push.
+
 ## How it is made
 
 It is plain HTML, CSS and JavaScript, with nothing to build. A release

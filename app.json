@@ -1,15 +1,41 @@
 {
   "name": "Weather",
+  "version": "1.0.1",
+  "api": 1,
   "icon": "cloud-sun",
   "about": "The weather where you are",
-  "words": ["forecast", "temperature", "rain"],
+  "words": [
+    "forecast",
+    "temperature",
+    "rain"
+  ],
   "access": [],
-  "network": { "connect": ["https://api.open-meteo.com"] },
   "bar": {
-    "section": "right",
     "icon": "icon.svg",
-    "text": "Weather",
     "opens": "popup.html",
-    "refresh": { "page": "refresh.html", "every": 900 }
+    "refresh": {
+      "every": 900,
+      "page": "refresh.html"
+    },
+    "section": "right",
+    "text": "Weather"
+  },
+  "network": {
+    "connect": [
+      "https://api.open-meteo.com"
+    ]
+  },
+  "files": {
+    "LICENSE": "sha256-XA/Ddg6VK/AXx6Fh6kQSwgpQXIZGA1s/RTtvVLUl1Ic=",
+    "README.md": "sha256-mwZuosKhs3iJOkm7V5UZkjPKo+8IFkMDYHQEItkwjYE=",
+    "app.css": "sha256-+4lxjah3QdJdYwzwem8xCLAf9drN2iaBRktses2trQE=",
+    "app.js": "sha256-ubwlnajqBsAlzorLettR8il2rSZQiLpnye5+/ZGp7OA=",
+    "icon.svg": "sha256-0GNTxqNjMPWNoG3kfkxFcX4+PAbTXVmVrOdpYYT9eok=",
+    "index.html": "sha256-rQCDiMSBQnzc7LRCSZNfMpNnQ9p93NGe6kSFrgq7slk=",
+    "popup.css": "sha256-PVxxQPcEiO5crix6Tr+1Lk230nKHDpBlAoww0U7KKgY=",
+    "popup.html": "sha256-uttP6A7dN5C8GVDnHahc/hjYRnQBFQk366Ba0YvyrhQ=",
+    "refresh.html": "sha256-CC2hKVLSH7hRQHSjVVsgYG+IN6SPvEziWsyGvN5MZwI=",
+    "refresh.js": "sha256-bWeGBevJAhX+Y666CYBGv/Qd33/1Jde/jgPtS1jMd+E=",
+    "weather.js": "sha256-rPkbAiwNxXPLWuw2IixyNX9LAlhOH0AGFXDIkOk4/bc="
   }
 }
